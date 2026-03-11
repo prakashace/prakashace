@@ -1,3 +1,2 @@
-Hello!
-![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+![Hello!](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
 
